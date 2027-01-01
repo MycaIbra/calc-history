@@ -2,7 +2,7 @@
 
 Android-калькулятор со связанными вычислениями. Измените цену в одной строке, и приложение пересчитает все суммы, в которых вы использовали ссылку на неё.
 
-[![Скачать APK 3.7](docs/apk.svg)](https://github.com/MycaIbra/calc-history/releases/download/v3.7/CalcHistory-3.7.apk) [![Скачать в RuStore](docs/rustore.svg)](https://www.rustore.ru/catalog/app/ru.calc.history.fixed)
+[![Скачать APK 3.8](docs/apk.svg)](https://github.com/MycaIbra/calc-history/releases/download/v3.8/CalcHistory-3.8.apk) [![Скачать в RuStore](docs/rustore.svg)](https://www.rustore.ru/catalog/app/ru.calc.history.fixed)
 
 Android 7.0 и выше · [Все версии и список изменений](https://github.com/MycaIbra/calc-history/releases)
 
@@ -24,10 +24,13 @@ Android 7.0 и выше · [Все версии и список изменени
 - В обычном режиме после AC кнопка «Назад» возвращает очищенный пример до начала нового ввода, пока приложение остаётся в памяти.
 - В меню доступны пять тем, размер цифр, яркость истории и настройки округления.
 
+Из буфера обмена можно вставлять денежные суммы с обозначениями валюты (например, `1 234,56 ₽`, `-$100`, `500 EUR`). Валютная метка удаляется, конвертация валют не выполняется.
+
 Вычисления выполняются локально с помощью BigDecimal. Деление и квадратный корень используют 34 значащие цифры. Округление на экране не меняет значение ссылки.
 
 ## Скачать
 
+- [Версия 3.8 — APK](https://github.com/MycaIbra/calc-history/releases/download/v3.8/CalcHistory-3.8.apk)
 - [Версия 3.7 — APK](https://github.com/MycaIbra/calc-history/releases/download/v3.7/CalcHistory-3.7.apk)
 - [Версия 3.6 — APK](https://github.com/MycaIbra/calc-history/releases/download/v3.6/CalcHistory-3.6.apk)
 - [RuStore](https://www.rustore.ru/catalog/app/ru.calc.history.fixed)
