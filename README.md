@@ -2,7 +2,7 @@
 
 Android-калькулятор со связанными вычислениями. Измените цену в одной строке, и приложение пересчитает все суммы, в которых вы использовали ссылку на неё.
 
-[![Скачать APK 3.8](docs/apk.svg)](https://github.com/MycaIbra/calc-history/releases/download/v3.8/CalcHistory-3.8.apk) [![Скачать в RuStore](docs/rustore.svg)](https://www.rustore.ru/catalog/app/ru.calc.history.fixed)
+[![Скачать APK 3.9](docs/apk.svg)](https://github.com/MycaIbra/calc-history/releases/download/v3.9/CalcHistory-3.9.apk) [![Скачать в RuStore](docs/rustore.svg)](https://www.rustore.ru/catalog/app/ru.calc.history.fixed)
 
 Android 7.0 и выше · [Все версии и список изменений](https://github.com/MycaIbra/calc-history/releases)
 
@@ -20,9 +20,9 @@ Android 7.0 и выше · [Все версии и список изменени
 
 - Коснитесь строки ввода для правки. В редакторе доступны скобки и вставка по долгому нажатию. Нажатие на результат копирует его.
 - Под выражением в редакторе находится лента памяти. Листайте её влево и вправо. Коснитесь кнопки с буквой и значением, чтобы вставить ссылку в позицию курсора. Удерживайте кнопку, чтобы посмотреть исходный пример. При правке строки доступны только предыдущие вычисления.
-- Enter сохраняет правку. AC или системная кнопка «Назад» отменяет её.
+- Enter сохраняет правку. Esc или системная кнопка «Назад» отменяет её.
 - В обычном режиме после AC кнопка «Назад» возвращает очищенный пример до начала нового ввода, пока приложение остаётся в памяти.
-- В меню доступны пять тем, размер цифр, яркость истории и настройки округления.
+- В меню доступны пять тем, размер цифр, яркость истории, настройки округления, виброотклик и звук клавиш (Выкл., Ретро, Механический).
 
 Из буфера обмена можно вставлять денежные суммы с обозначениями валюты (например, `1 234,56 ₽`, `-$100`, `500 EUR`). Валютная метка удаляется, конвертация валют не выполняется.
 
@@ -30,6 +30,7 @@ Android 7.0 и выше · [Все версии и список изменени
 
 ## Скачать
 
+- [Версия 3.9 — APK](https://github.com/MycaIbra/calc-history/releases/download/v3.9/CalcHistory-3.9.apk)
 - [Версия 3.8 — APK](https://github.com/MycaIbra/calc-history/releases/download/v3.8/CalcHistory-3.8.apk)
 - [Версия 3.7 — APK](https://github.com/MycaIbra/calc-history/releases/download/v3.7/CalcHistory-3.7.apk)
 - [Версия 3.6 — APK](https://github.com/MycaIbra/calc-history/releases/download/v3.6/CalcHistory-3.6.apk)
